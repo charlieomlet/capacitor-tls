@@ -1,4 +1,4 @@
-export declare type Encoding = 'base64' | 'utf8' | 'hex';
+export type Encoding = 'base64' | 'utf8' | 'hex';
 export interface TlsPermissions {
     nearbyWifi: 'granted' | 'denied' | 'prompt';
 }
